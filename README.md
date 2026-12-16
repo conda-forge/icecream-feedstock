@@ -157,5 +157,4 @@ Feedstock Maintainers
 =====================
 
 * [@Jakeroid](https://github.com/Jakeroid/)
-* [@alexmojaki](https://github.com/alexmojaki/)
 
